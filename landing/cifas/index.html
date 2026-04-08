@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CIFAS Marker / Banking Access | Claims Hub</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%231a1a2e'/%3E%3Ctext%20x='50%25'%20y='56%25'%20dominant-baseline='middle'%20text-anchor='middle'%20font-family='Inter,Arial'%20font-size='30'%20fill='%23d4a853'%3ECL%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="stylesheet" href="../shared/claim-funnel.css" />
+  <script>
+    window.__CLAIM_CONFIG__ = {
+      claimType: 'cifas',
+      pageKey: 'cifas_claim',
+      leadWebhookUrl: '',
+      requiredFields: ['full_name', 'phone', 'email', 'postcode', 'issue_type', 'details']
+    };
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="/landing/" aria-label="Claims hub home">
+        <span class="brand__mark">CH</span>
+        <span class="brand__name">Claims Hub</span>
+      </a>
+      <nav class="header__nav">
+        <a class="header__link" href="/landing/">Claims Hub</a>
+        <a class="header__link" href="/landing/spray-foam/index.html#lead">Spray Foam</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="container">
+      <div class="page__head">
+        <div>
+          <h1 class="page__title">CIFAS Marker / Banking Access</h1>
+          <p class="page__subtitle">Share a few details so we can route you to the right next step. Local previews do not send data; production submissions are stored for review.</p>
+          <div class="disclaimer">
+            <div class="disclaimer__title">Important</div>
+            <div class="disclaimer__body">We provide general guidance and an initial routing form. Submitting your details does not guarantee eligibility or outcomes. This is not legal advice.</div>
+          </div>
+        </div>
+        <div class="page__crumbs">
+          <a href="/landing/">Home</a>
+          <span>/</span>
+          <span>CIFAS</span>
+        </div>
+      </div>
+
+      <div class="grid">
+        <section class="panel">
+          <h2>What we’ll ask</h2>
+          <p>Only the basics needed for an initial review.</p>
+          <ul class="list">
+            <li>Your contact details</li>
+            <li>Whether you’re locked out of an account, declined, or told about a marker</li>
+            <li>Short description of what happened</li>
+          </ul>
+        </section>
+
+        <section class="panel" id="lead">
+          <div class="form-progress">
+            <div class="form-progress__label">Progress</div>
+            <div id="progressPct" class="form-progress__pct">0%</div>
+          </div>
+          <div id="progressBar" class="form-progress__bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="progressFill" class="form-progress__fill"></div>
+          </div>
+
+          <form id="claimForm" class="form" novalidate>
+            <input type="hidden" id="utmSource" name="utm_source" />
+            <input type="hidden" id="utmMedium" name="utm_medium" />
+            <input type="hidden" id="utmCampaign" name="utm_campaign" />
+            <input type="hidden" id="utmContent" name="utm_content" />
+            <input type="hidden" id="utmTerm" name="utm_term" />
+            <input type="hidden" id="claimType" name="claim_type" />
+
+            <div class="two-col">
+              <div class="field">
+                <label for="full_name">Full name</label>
+                <input id="full_name" name="full_name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="postcode">Postcode</label>
+                <input id="postcode" name="postcode" type="text" autocomplete="postal-code" required />
+              </div>
+            </div>
+
+            <div class="two-col">
+              <div class="field">
+                <label for="phone">Phone</label>
+                <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="issue_type">What best describes the issue?</label>
+              <select id="issue_type" name="issue_type" required>
+                <option value="" selected disabled>Select one</option>
+                <option value="account_closed">Account closed / restricted</option>
+                <option value="declined">Declined for banking / credit</option>
+                <option value="marker_mentioned">Told about a CIFAS marker</option>
+                <option value="fraud_victim">Victim of fraud / identity misuse</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="details">Briefly describe what happened</label>
+              <textarea id="details" name="details" required></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Submit</button>
+            <div id="formStatus" class="form__status" aria-live="polite"></div>
+          </form>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="footer__brand">Claims Hub</div>
+        <div class="footer__meta">Developed by <a href="https://saspire.org/" target="_blank" rel="noreferrer">Saspire</a></div>
+      </div>
+      <div class="footer__right">© 2026. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="../shared/claim-funnel.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Claims Hub</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%231a1a2e'/%3E%3Ctext%20x='50%25'%20y='56%25'%20dominant-baseline='middle'%20text-anchor='middle'%20font-family='Inter,Arial'%20font-size='30'%20fill='%23d4a853'%3ECL%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="/landing/" aria-label="Claims hub home">
+        <span class="brand__mark">CH</span>
+        <span class="brand__name">Claims Hub</span>
+      </a>
+      <nav class="header__nav">
+        <a class="header__link" href="/demo/index.html">View Demo</a>
+        <a class="header__link" href="/landing/spray-foam/index.html#lead">Spray Foam</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <div id="submissionNotice" class="notice" hidden></div>
+          <h1>Find the right claim pathway</h1>
+          <p class="hero__sub">Choose a claim type below and we’ll route you to the right assessment form.</p>
+
+          <form class="claim-search" action="#" autocomplete="off">
+            <label class="claim-search__label" for="claim-search">Search claim types</label>
+            <div class="claim-search__row">
+              <input id="claim-search" class="claim-search__input" type="text" placeholder="e.g. spray foam, mortgage, insulation" />
+              <button class="btn btn--primary" type="submit">Search</button>
+            </div>
+            <p class="claim-search__hint">Search is a UI filter only (no data is sent).</p>
+          </form>
+
+          <div class="hero__cta">
+            <a id="primaryCta" class="btn btn--primary" href="/landing/spray-foam/index.html#lead">Start an assessment</a>
+            <a class="btn btn--ghost" href="#categories">Browse Categories</a>
+          </div>
+
+          <div class="disclaimer">
+            <div class="disclaimer__title">Important</div>
+            <div class="disclaimer__body">We provide general guidance and an initial routing form. Submitting your details does not guarantee eligibility or outcomes. This is not legal advice.</div>
+          </div>
+        </div>
+
+        <div class="hero__panel" aria-hidden="true">
+          <div class="hero__panel-card">
+            <div class="hero__panel-title">How it works</div>
+            <div class="hero__panel-steps">
+              <div class="step">
+                <div class="step__num">1</div>
+                <div class="step__body">
+                  <div class="step__title">Select a claim type</div>
+                  <div class="step__desc">Choose the pathway that matches your situation.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">2</div>
+                <div class="step__body">
+                  <div class="step__title">Provide key details</div>
+                  <div class="step__desc">Share enough context for an initial assessment.</div>
+                </div>
+              </div>
+              <div class="step">
+                <div class="step__num">3</div>
+                <div class="step__body">
+                  <div class="step__title">Next steps</div>
+                  <div class="step__desc">We guide you to an assessment / quote flow.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="categories" class="categories">
+      <div class="container">
+        <div class="section-head">
+          <h2>Claim categories</h2>
+          <p class="section-sub">Choose a category to start the right form.</p>
+        </div>
+
+        <div class="cards" id="claim-cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <div class="footer__brand">Claims Hub</div>
+        <div class="footer__meta">Developed by <a href="https://saspire.org/" target="_blank" rel="noreferrer">Saspire</a></div>
+      </div>
+      <div class="footer__right">© 2026. All Rights Reserved.</div>
+    </div>
+  </footer>
+
+  <script src="/landing/claims-registry.js"></script>
+  <script src="/landing/hub.js"></script>
+</body>
+</html>

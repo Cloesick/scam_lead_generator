@@ -1,0 +1,250 @@
+:root {
+  --primary-dark: #1a1a2e;
+  --primary-charcoal: #2d2d44;
+  --accent-gold: #d4a853;
+  --white: #ffffff;
+  --off-white: #f5f5f5;
+  --muted-grey: #6c6c6c;
+  --bg-light: #f8f9fa;
+  --border: #e5e7eb;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.page {
+  padding: 28px 0 64px;
+}
+
+.page__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.page__title {
+  margin: 0;
+  font-size: 2rem;
+  color: var(--primary-dark);
+}
+
+.page__subtitle {
+  margin: 8px 0 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.page__crumbs {
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.page__crumbs a {
+  text-decoration: none;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 980px) {
+  .grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+}
+
+.panel {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 16px;
+  box-shadow: var(--shadow);
+}
+
+.panel h2 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  color: var(--primary-dark);
+}
+
+.panel p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.55;
+}
+
+.list {
+  margin: 12px 0 0;
+  padding-left: 18px;
+  color: #475569;
+}
+
+.list li {
+  margin: 8px 0;
+}
+
+.form-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.form-progress__label {
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.form-progress__pct {
+  font-weight: 900;
+  color: var(--primary-dark);
+}
+
+.form-progress__bar {
+  height: 10px;
+  background: rgba(26, 26, 46, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(26, 26, 46, 0.10);
+}
+
+.form-progress__fill {
+  height: 100%;
+  width: 0%;
+  background: var(--accent-gold);
+  transition: width 180ms ease;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field label {
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  outline: none;
+  font-family: inherit;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: rgba(212, 168, 83, 0.9);
+  box-shadow: 0 0 0 4px rgba(212, 168, 83, 0.16);
+}
+
+.field textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 680px) {
+  .two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.form__status {
+  margin-top: 6px;
+  font-weight: 700;
+}
+
+.form__status--error {
+  color: #b91c1c;
+}
+
+.form__status--success {
+  color: #065f46;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1px solid transparent;
+  font-size: 1rem;
+}
+
+.btn--primary {
+  background: var(--accent-gold);
+  color: var(--primary-dark);
+}
+
+.btn--primary:hover {
+  filter: brightness(0.97);
+}
+
+.btn--ghost {
+  background: transparent;
+  border-color: rgba(26, 26, 46, 0.18);
+  color: var(--primary-dark);
+}
+
+.btn--ghost:hover {
+  background: rgba(26, 26, 46, 0.06);
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  background: var(--white);
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 18px 0;
+  flex-wrap: wrap;
+}
+
+.footer__meta a {
+  text-decoration: underline;
+}

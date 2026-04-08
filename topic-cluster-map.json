@@ -1,0 +1,250 @@
+{
+  "pillarPages": [
+    {
+      "id": "cifas-pillar",
+      "title": "The Complete Guide to CIFAS Markers in 2026",
+      "slug": "complete-guide-cifas-markers-2026",
+      "claimType": "cifas",
+      "wordCount": 3500,
+      "chapters": 10,
+      "funnelLink": "/landing/cifas/",
+      "clusters": [
+        "CIFAS_FOUNDATION",
+        "CIFAS_DURATION",
+        "CIFAS_BANKING",
+        "CIFAS_CATEGORIES",
+        "CIFAS_PROTECTION",
+        "CIFAS_APPEAL",
+        "CIFAS_EMPLOYMENT",
+        "CIFAS_RECOVERY",
+        "CIFAS_CHECKING",
+        "CIFAS_LENDER_CHECKS",
+        "CIFAS_MORTGAGES",
+        "CIFAS_FIRST_PARTY",
+        "CIFAS_VS_HUNTER"
+      ]
+    },
+    {
+      "id": "spray-foam-pillar",
+      "title": "Spray Foam Insulation and Mortgages: The Definitive Guide",
+      "slug": "spray-foam-insulation-mortgages-guide",
+      "claimType": "spray_foam",
+      "wordCount": 4200,
+      "chapters": 12,
+      "funnelLink": "/landing/spray-foam/",
+      "clusters": [
+        "SPRAY_FOAM_FOUNDATION",
+        "SPRAY_FOAM_COSTS",
+        "SPRAY_FOAM_SURVEYS",
+        "SPRAY_FOAM_ALTERNATIVES",
+        "SPRAY_FOAM_SCIENCE",
+        "SPRAY_FOAM_INSURANCE",
+        "SPRAY_FOAM_REGULATIONS",
+        "SPRAY_FOAM_SELLING",
+        "SPRAY_FOAM_LOFT",
+        "SPRAY_FOAM_DIY",
+        "SPRAY_FOAM_ENERGY",
+        "SPRAY_FOAM_TIMELINE",
+        "NEW_BUILD_SPRAY_FOAM",
+        "LISTED_BUILDINGS_SPRAY_FOAM"
+      ]
+    },
+    {
+      "id": "mis-sold-finance-pillar",
+      "title": "Mis-Sold Finance Claims: Your Complete Rights Guide",
+      "slug": "mis-sold-finance-claims-complete-guide",
+      "claimType": "mis_sold_finance",
+      "wordCount": 3800,
+      "chapters": 11,
+      "funnelLink": "/landing/mis-sold-finance/",
+      "clusters": [
+        "MIS_SOLD_FOUNDATION",
+        "CAR_FINANCE_CLUSTER",
+        "SECURED_LOANS_CLUSTER",
+        "MORTGAGE_CLUSTER",
+        "PAYDAY_LOANS_CLUSTER",
+        "EQUITY_RELEASE_CLUSTER",
+        "BTL_CLUSTER",
+        "GUARANTOR_LOANS_CLUSTER",
+        "BRIDGING_LOANS_CLUSTER",
+        "PPI_CLUSTER",
+        "CREDIT_CARD_PPI_CLUSTER",
+        "RENT_TO_OWN_CLUSTER",
+        "LOGBOOK_LOANS_CLUSTER",
+        "DOORSTEP_LENDING_CLUSTER"
+      ]
+    },
+    {
+      "id": "consumer-rights-pillar",
+      "title": "UK Consumer Rights: The Complete Dispute Resolution Guide",
+      "slug": "uk-consumer-rights-dispute-resolution-guide",
+      "claimType": "consumer_disputes",
+      "wordCount": 3600,
+      "chapters": 10,
+      "funnelLink": "/landing/consumer-disputes/",
+      "clusters": [
+        "CONSUMER_RIGHTS_FOUNDATION",
+        "CONSUMER_RIGHTS_TOOLS",
+        "CONSUMER_RIGHTS_GOODS",
+        "OMBUDSMAN_CLUSTER",
+        "DELIVERY_CLUSTER",
+        "ONLINE_SHOPPING_CLUSTER",
+        "TRAVEL_CLUSTER",
+        "SUBSCRIPTION_CLUSTER",
+        "GYM_CLUSTER",
+        "MOBILE_CLUSTER",
+        "ENERGY_DISPUTES_CLUSTER",
+        "CAR_DISPUTES_CLUSTER",
+        "BUILDER_DISPUTES_CLUSTER",
+        "WEDDING_DISPUTES_CLUSTER"
+      ]
+    }
+  ],
+  "topicClusters": {
+    "CIFAS_FOUNDATION": {
+      "name": "CIFAS Foundation & Basics",
+      "pillar": "cifas-pillar",
+      "description": "Core educational content on what CIFAS markers are and immediate impacts",
+      "posts": [
+        "what-is-cifas-marker-banking-impact",
+        "cifas-category-1-vs-6",
+        "cifas-vs-credit-score"
+      ]
+    },
+    "CIFAS_DURATION": {
+      "name": "CIFAS Duration & Removal",
+      "pillar": "cifas-pillar",
+      "description": "Timeline-focused content on marker duration and removal process",
+      "posts": [
+        "cifas-marker-duration-removal",
+        "cifas-marker-expiry",
+        "cifas-marker-removed-recovery"
+      ]
+    },
+    "CIFAS_BANKING": {
+      "name": "CIFAS & Banking Access",
+      "pillar": "cifas-pillar",
+      "description": "Banking options and restrictions with active CIFAS markers",
+      "posts": [
+        "bank-account-cifas-marker",
+        "cifas-business-account",
+        "cifas-debt-management"
+      ]
+    },
+    "SPRAY_FOAM_FOUNDATION": {
+      "name": "Spray Foam & Mortgage Basics",
+      "pillar": "spray-foam-pillar",
+      "description": "Core content on why lenders reject spray foam and mortgage implications",
+      "posts": [
+        "spray-foam-stop-remortgaging",
+        "spray-foam-illegal-uk",
+        "spray-foam-property-surveys"
+      ]
+    },
+    "SPRAY_FOAM_COSTS": {
+      "name": "Spray Foam Removal Costs",
+      "pillar": "spray-foam-pillar",
+      "description": "Cost breakdowns, quotes, and financial planning for removal",
+      "posts": [
+        "spray-foam-removal-cost-2026",
+        "spray-foam-removal-grants",
+        "home-insurance-spray-foam-removal"
+      ]
+    },
+    "MIS_SOLD_FOUNDATION": {
+      "name": "Mis-Selling Basics & Warning Signs",
+      "pillar": "mis-sold-finance-pillar",
+      "description": "Educational content on identifying and understanding financial mis-selling",
+      "posts": [
+        "warning-signs-mis-sold-finance",
+        "mortgage-broker-commission"
+      ]
+    },
+    "CAR_FINANCE_CLUSTER": {
+      "name": "Car Finance Mis-Selling",
+      "pillar": "mis-sold-finance-pillar",
+      "description": "PCP, HP, and car finance commission mis-selling claims",
+      "posts": [
+        "car-finance-mis-selling-rights",
+        "hire-purchase-mis-selling"
+      ]
+    },
+    "CONSUMER_RIGHTS_FOUNDATION": {
+      "name": "Consumer Rights Basics",
+      "pillar": "consumer-rights-pillar",
+      "description": "Core consumer protection laws and dispute resolution fundamentals",
+      "posts": [
+        "resolve-consumer-dispute-without-court",
+        "faulty-goods-consumer-rights-act"
+      ]
+    },
+    "CONSUMER_RIGHTS_TOOLS": {
+      "name": "Consumer Protection Tools",
+      "pillar": "consumer-rights-pillar",
+      "description": "Section 75, chargeback, and other consumer protection mechanisms",
+      "posts": [
+        "section-75-consumer-credit-act",
+        "complaint-letter-template"
+      ]
+    }
+  },
+  "internalLinkingRules": {
+    "pillarToPillar": "Cross-link related pillars in relevant chapters (e.g., CIFAS pillar links to Consumer Rights pillar in appeals chapter)",
+    "pillarToCluster": "Each pillar links to all posts in its clusters via contextual anchor text",
+    "clusterToPillar": "Every cluster post links back to its pillar page in intro and conclusion",
+    "clusterToCluster": "Related cluster posts link to each other (2-3 contextual links per post)",
+    "clusterToFunnel": "All posts link to relevant funnel page with UTM parameters",
+    "anchorTextVariation": "Use 3-5 different anchor text variations per target page to avoid over-optimization"
+  },
+  "schemaMarkupStrategy": {
+    "pillarPages": [
+      "Article",
+      "HowTo",
+      "FAQPage",
+      "WebPage"
+    ],
+    "blogPosts": {
+      "default": ["Article"],
+      "howTo": ["Article", "HowTo"],
+      "faq": ["Article", "FAQPage"],
+      "listicle": ["Article", "ItemList"],
+      "calculator": ["Article", "WebApplication"],
+      "comparison": ["Article", "Table"]
+    }
+  },
+  "updateSchedule": {
+    "critical": {
+      "frequency": "Quarterly",
+      "posts": [
+        "All pillar pages",
+        "Spray foam regulations",
+        "Cost guides with pricing"
+      ]
+    },
+    "high": {
+      "frequency": "Annual",
+      "posts": [
+        "All high-priority SEO posts",
+        "FCA regulation updates",
+        "Lender policy changes"
+      ]
+    },
+    "medium": {
+      "frequency": "Bi-annual",
+      "posts": [
+        "Specific product mis-selling (car finance, payday)",
+        "Compensation figures",
+        "Ombudsman contact details"
+      ]
+    },
+    "eventDriven": {
+      "triggers": [
+        "FCA regulatory changes",
+        "Major court rulings",
+        "Building regulation updates",
+        "Lender policy announcements",
+        "Industry scandals"
+      ]
+    }
+  }
+}
