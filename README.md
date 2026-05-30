@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # scam_lead_generator
 
 Static demo + landing pages for lead-generation campaigns.
@@ -57,3 +58,30 @@ See `TRACKING-SETUP.md` (see also `docs/technical/README.md`) for:
 ## User guide
 
 - `VERCEL-DEMO-GUIDE.md` (see also `docs/how-to/README.md`)
+=======
+# ScamLeadGenerator-ShortAds
+
+> Lead Generation project built with Static/Other
+
+## Tech Stack
+
+HTML/CSS
+
+## Getting Started
+
+```bash
+# Open index.html in browser
+# or use a local server:
+npx serve .
+```
+
+## Docker
+
+```bash
+docker-compose up --build
+```
+
+## License
+
+MIT
+>>>>>>> d01f58c (chore: add project config (Prettier, Docker, CI/CD))
